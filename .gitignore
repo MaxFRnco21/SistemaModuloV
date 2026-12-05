@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos comprimidos
+*.zip
+
+# Configuración local
+.env
+.streamlit/secrets.toml
